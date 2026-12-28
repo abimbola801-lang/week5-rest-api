@@ -1,0 +1,28 @@
+{
+  "Student1": {
+    "name": "Sample Student",
+    "studentID": "ANON-0001",
+    "labGroup": "Sample Lab Group"
+  },
+  "Student2": {
+    "name": "Jonhthon",
+    "Age": "33",
+    "Qualification": "BSC",
+    "Email": "std123@gm.com",
+    "id": 1
+  },
+  "Student3": {
+    "name": "David",
+    "Age": "23",
+    "Qualification": "HNC",
+    "Email": "Abc@gm.com",
+    "id": 2
+  },
+  "Student4": {
+    "name": "Emily",
+    "Age": "25",
+    "Qualification": "A-level",
+    "Email": "email@gm.com",
+    "id": 3
+  }
+}
